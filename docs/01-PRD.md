@@ -68,8 +68,17 @@ Ser a forma mais rápida e confiável de um contador transformar a Reforma Tribu
 - Retenção: escritórios ativos no mês 3.
 - Qualidade: % de citações verificadas (meta 100%).
 
-## 10. Modelo de receita **[validar preços]**
-Assinatura mensal por escritório com franquia de pareceres + pareceres avulsos excedentes.
+## 10. Modelo de receita
+**Decisão (2026-12-04):** assinatura mensal de **R$ 149/mês por escritório**, com franquia de **30 pareceres/mês**. Pareceres excedentes são cobrados avulsos (valor a definir). Público do MVP: somente escritórios.
+
+**Referências de mercado** (páginas públicas capturadas em 2026-12-04; não verificadas ao vivo, podem ter mudado):
+- LegJur Escritório: R$ 249,90/mês (100 processos, portal do cliente com marca). LegJur individual: R$ 39,90/mês.
+- Jurídico AI: a partir de R$ 55,90/mês (plano individual).
+- Jusbrasil: plano Premium ilimitado; contrato público de R$ 21.252,65/ano para 10 usuários (≈ R$ 177/usuário/mês).
+- Escavador: R$ 9,90 a R$ 49,90/mês (consulta processual, não geração de parecer).
+- Software contábil (ex.: Domínio): sem preço público encontrado.
+
+**Premissa a validar:** a franquia de 30 pareceres por R$ 149 implica custo variável máximo de ≈ R$ 4,97 por parecer para manter margem positiva. Medir o custo real (LLM, hospedagem, PDF) antes do lançamento. **[validar custo]**
 
 ## 11. Riscos principais
 Ver `06-Restricoes.md`.
