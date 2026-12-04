@@ -1,0 +1,13 @@
+/* FundamentaPro — tokens de marca */
+:root {
+  --fp-navy: #0B2545;      /* primária: confiança e direito */
+  --fp-teal: #13A89E;      /* ação e destaque: contabilidade e fluxo */
+  --fp-gold: #C9A227;      /* insight e IA: uso pontual */
+  --fp-paper: #F7F5EF;     /* fundo */
+  --fp-ink: #1B1F24;       /* texto */
+  --fp-slate: #5B6670;     /* texto secundário */
+  --fp-border: #D9D6CC;
+
+  --fp-font-display: "Sora", "Inter", system-ui, sans-serif;
+  --fp-font-body: "Inter", system-ui, sans-serif;
+}
