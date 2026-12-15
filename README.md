@@ -11,3 +11,4 @@
 6. [Restrições](docs/06-Restricoes.md)
 7. [Funil e Eventos](docs/07-Funil-Eventos.md)
 8. [Stakeholders](docs/08-Stakeholders.md)
+9. [Diagram](docs/09-Diagram.md)
